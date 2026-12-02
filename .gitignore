@@ -1,0 +1,9 @@
+.env*
+*.pem
+*.key
+*.local.json
+__pycache__/
+downloads/
+results*/
+runtime/
+slurm-*.out
