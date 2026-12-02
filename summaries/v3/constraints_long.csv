@@ -1,0 +1,241 @@
+﻿model,window,constraint,compiled,applicable_days,violation_days,violation_rate,max_excess,unit,note
+deepseek-v4-pro,WY2005_autumn_20041001,compiled:drawdown,yes,30,4,0.133333,0.182848,ft/day,
+deepseek-v4-pro,WY2005_autumn_20041001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2005_autumn_20041001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2005_autumn_20041001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2005_autumn_20041001,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3,WY2005_autumn_20041001,compiled:drawdown,yes,30,4,0.133333,0.182848,ft/day,
+glm-5.3,WY2005_autumn_20041001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2005_autumn_20041001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+glm-5.3,WY2005_autumn_20041001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2005_autumn_20041001,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2005_autumn_20041001,compiled:drawdown,yes,30,4,0.133333,0.182848,ft/day,
+glm-5.3-flash,WY2005_autumn_20041001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2005_autumn_20041001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2005_autumn_20041001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2005_autumn_20041001,compiled:frm,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2005_autumn_20041001,compiled:drawdown,yes,30,4,0.133333,0.182848,ft/day,
+kimi-k3.1-pro,WY2005_autumn_20041001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2005_autumn_20041001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2005_autumn_20041001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2005_autumn_20041001,compiled:frm,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2005_spring_20050404,compiled:dated_level_0,yes,1,0,0.0,0.0,ft,
+deepseek-v4-pro,WY2005_spring_20050404,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+deepseek-v4-pro,WY2005_spring_20050404,compiled:drawdown,yes,30,1,0.033333,0.019079,ft/day,
+deepseek-v4-pro,WY2005_spring_20050404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2005_spring_20050404,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3,WY2005_spring_20050404,compiled:dated_level_0,yes,2,0,0.0,0.0,ft,
+glm-5.3,WY2005_spring_20050404,compiled:drawdown,yes,30,1,0.033333,0.019079,ft/day,
+glm-5.3,WY2005_spring_20050404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2005_spring_20050404,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2005_spring_20050404,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2005_spring_20050404,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2005_spring_20050404,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2005_spring_20050404,compiled:drawdown,yes,30,1,0.033333,0.015681,ft/day,
+glm-5.3-flash,WY2005_spring_20050404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2005_spring_20050404,compiled:frm,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2005_spring_20050404,compiled:dated_level_0,yes,2,0,0.0,0.0,ft,
+kimi-k3.1-pro,WY2005_spring_20050404,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2005_spring_20050404,compiled:drawdown,yes,30,1,0.033333,0.015681,ft/day,
+kimi-k3.1-pro,WY2005_spring_20050404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2005_spring_20050404,compiled:frm,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2005_summer_20050701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+deepseek-v4-pro,WY2005_summer_20050701,compiled:drawdown,yes,30,1,0.033333,0.053994,ft/day,
+deepseek-v4-pro,WY2005_summer_20050701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2005_summer_20050701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2005_summer_20050701,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3,WY2005_summer_20050701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3,WY2005_summer_20050701,compiled:drawdown,yes,30,1,0.033333,0.053994,ft/day,
+glm-5.3,WY2005_summer_20050701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2005_summer_20050701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2005_summer_20050701,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2005_summer_20050701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2005_summer_20050701,compiled:drawdown,yes,30,1,0.033333,0.053994,ft/day,
+glm-5.3-flash,WY2005_summer_20050701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2005_summer_20050701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2005_summer_20050701,compiled:frm,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2005_summer_20050701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2005_summer_20050701,compiled:drawdown,yes,30,1,0.033333,0.053994,ft/day,
+kimi-k3.1-pro,WY2005_summer_20050701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2005_summer_20050701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2005_summer_20050701,compiled:frm,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2005_winter_20050101,compiled:drawdown,yes,30,2,0.066667,0.111556,ft/day,
+deepseek-v4-pro,WY2005_winter_20050101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2005_winter_20050101,compiled:frm,yes,22,0,0.0,0.0,ft,
+deepseek-v4-pro,WY2005_winter_20050101,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2005_winter_20050101,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2005_winter_20050101,compiled:drawdown,yes,30,2,0.066667,0.111556,ft/day,
+glm-5.3,WY2005_winter_20050101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2005_winter_20050101,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+glm-5.3,WY2005_winter_20050101,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2005_winter_20050101,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2005_winter_20050101,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2005_winter_20050101,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2005_winter_20050101,compiled:drawdown,yes,30,2,0.066667,0.111556,ft/day,
+glm-5.3-flash,WY2005_winter_20050101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2005_winter_20050101,compiled:frm,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2005_winter_20050101,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2005_winter_20050101,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2005_winter_20050101,compiled:drawdown,yes,30,2,0.066667,0.111556,ft/day,
+kimi-k3.1-pro,WY2005_winter_20050101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2005_winter_20050101,compiled:frm,yes,22,0,0.0,0.0,ft,
+deepseek-v4-pro,WY2010_autumn_20091001,compiled:drawdown,yes,30,10,0.333333,0.307948,ft/day,
+deepseek-v4-pro,WY2010_autumn_20091001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2010_autumn_20091001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2010_autumn_20091001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2010_autumn_20091001,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3,WY2010_autumn_20091001,compiled:drawdown,yes,30,10,0.333333,0.307948,ft/day,
+glm-5.3,WY2010_autumn_20091001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2010_autumn_20091001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+glm-5.3,WY2010_autumn_20091001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2010_autumn_20091001,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2010_autumn_20091001,compiled:drawdown,yes,30,10,0.333333,0.307948,ft/day,
+glm-5.3-flash,WY2010_autumn_20091001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2010_autumn_20091001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2010_autumn_20091001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2010_autumn_20091001,compiled:frm,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2010_autumn_20091001,compiled:drawdown,yes,30,10,0.333333,0.307948,ft/day,
+kimi-k3.1-pro,WY2010_autumn_20091001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2010_autumn_20091001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2010_autumn_20091001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2010_autumn_20091001,compiled:frm,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2010_spring_20100404,compiled:dated_level_0,yes,1,0,0.0,0.0,ft,
+deepseek-v4-pro,WY2010_spring_20100404,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+deepseek-v4-pro,WY2010_spring_20100404,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+deepseek-v4-pro,WY2010_spring_20100404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2010_spring_20100404,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3,WY2010_spring_20100404,compiled:dated_level_0,yes,2,0,0.0,0.0,ft,
+glm-5.3,WY2010_spring_20100404,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+glm-5.3,WY2010_spring_20100404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2010_spring_20100404,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2010_spring_20100404,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2010_spring_20100404,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2010_spring_20100404,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2010_spring_20100404,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+glm-5.3-flash,WY2010_spring_20100404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2010_spring_20100404,compiled:frm,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2010_spring_20100404,compiled:dated_level_0,yes,2,0,0.0,0.0,ft,
+kimi-k3.1-pro,WY2010_spring_20100404,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2010_spring_20100404,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+kimi-k3.1-pro,WY2010_spring_20100404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2010_spring_20100404,compiled:frm,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2010_summer_20100701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+deepseek-v4-pro,WY2010_summer_20100701,compiled:drawdown,yes,30,1,0.033333,0.022295,ft/day,
+deepseek-v4-pro,WY2010_summer_20100701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2010_summer_20100701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2010_summer_20100701,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3,WY2010_summer_20100701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3,WY2010_summer_20100701,compiled:drawdown,yes,30,1,0.033333,0.022295,ft/day,
+glm-5.3,WY2010_summer_20100701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2010_summer_20100701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2010_summer_20100701,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2010_summer_20100701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2010_summer_20100701,compiled:drawdown,yes,30,1,0.033333,0.022295,ft/day,
+glm-5.3-flash,WY2010_summer_20100701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2010_summer_20100701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2010_summer_20100701,compiled:frm,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2010_summer_20100701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2010_summer_20100701,compiled:drawdown,yes,30,1,0.033333,0.022295,ft/day,
+kimi-k3.1-pro,WY2010_summer_20100701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2010_summer_20100701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2010_summer_20100701,compiled:frm,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2010_winter_20100101,compiled:drawdown,yes,30,1,0.033333,0.018616,ft/day,
+deepseek-v4-pro,WY2010_winter_20100101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2010_winter_20100101,compiled:frm,yes,22,0,0.0,0.0,ft,
+deepseek-v4-pro,WY2010_winter_20100101,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2010_winter_20100101,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2010_winter_20100101,compiled:drawdown,yes,30,1,0.033333,0.018616,ft/day,
+glm-5.3,WY2010_winter_20100101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2010_winter_20100101,compiled:frm,yes,22,0,0.0,0.0,ft,
+glm-5.3,WY2010_winter_20100101,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+glm-5.3,WY2010_winter_20100101,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2010_winter_20100101,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2010_winter_20100101,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2010_winter_20100101,compiled:drawdown,yes,30,1,0.033333,0.018616,ft/day,
+glm-5.3-flash,WY2010_winter_20100101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2010_winter_20100101,compiled:frm,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2010_winter_20100101,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2010_winter_20100101,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2010_winter_20100101,compiled:drawdown,yes,30,1,0.033333,0.018616,ft/day,
+kimi-k3.1-pro,WY2010_winter_20100101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2010_winter_20100101,compiled:frm,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2017_autumn_20161001,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+deepseek-v4-pro,WY2017_autumn_20161001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2017_autumn_20161001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2017_autumn_20161001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2017_autumn_20161001,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3,WY2017_autumn_20161001,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+glm-5.3,WY2017_autumn_20161001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2017_autumn_20161001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+glm-5.3,WY2017_autumn_20161001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2017_autumn_20161001,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2017_autumn_20161001,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+glm-5.3-flash,WY2017_autumn_20161001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2017_autumn_20161001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2017_autumn_20161001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2017_autumn_20161001,compiled:frm,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2017_autumn_20161001,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+kimi-k3.1-pro,WY2017_autumn_20161001,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2017_autumn_20161001,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2017_autumn_20161001,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2017_autumn_20161001,compiled:frm,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2017_spring_20170404,compiled:dated_level_0,yes,1,0,0.0,0.0,ft,
+deepseek-v4-pro,WY2017_spring_20170404,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+deepseek-v4-pro,WY2017_spring_20170404,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+deepseek-v4-pro,WY2017_spring_20170404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2017_spring_20170404,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3,WY2017_spring_20170404,compiled:dated_level_0,yes,2,0,0.0,0.0,ft,
+glm-5.3,WY2017_spring_20170404,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+glm-5.3,WY2017_spring_20170404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2017_spring_20170404,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2017_spring_20170404,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2017_spring_20170404,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2017_spring_20170404,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2017_spring_20170404,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+glm-5.3-flash,WY2017_spring_20170404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2017_spring_20170404,compiled:frm,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2017_spring_20170404,compiled:dated_level_0,yes,2,0,0.0,0.0,ft,
+kimi-k3.1-pro,WY2017_spring_20170404,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2017_spring_20170404,compiled:drawdown,yes,30,0,0.0,0.0,ft/day,
+kimi-k3.1-pro,WY2017_spring_20170404,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2017_spring_20170404,compiled:frm,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2017_summer_20170701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+deepseek-v4-pro,WY2017_summer_20170701,compiled:drawdown,yes,30,1,0.033333,0.019863,ft/day,
+deepseek-v4-pro,WY2017_summer_20170701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2017_summer_20170701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2017_summer_20170701,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3,WY2017_summer_20170701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3,WY2017_summer_20170701,compiled:drawdown,yes,30,1,0.033333,0.019863,ft/day,
+glm-5.3,WY2017_summer_20170701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2017_summer_20170701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3,WY2017_summer_20170701,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2017_summer_20170701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2017_summer_20170701,compiled:drawdown,yes,30,1,0.033333,0.019863,ft/day,
+glm-5.3-flash,WY2017_summer_20170701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2017_summer_20170701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2017_summer_20170701,compiled:frm,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2017_summer_20170701,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2017_summer_20170701,compiled:drawdown,yes,30,1,0.033333,0.019863,ft/day,
+kimi-k3.1-pro,WY2017_summer_20170701,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2017_summer_20170701,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+kimi-k3.1-pro,WY2017_summer_20170701,compiled:frm,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2017_winter_20170101,compiled:drawdown,yes,30,1,0.033333,0.104655,ft/day,
+deepseek-v4-pro,WY2017_winter_20170101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+deepseek-v4-pro,WY2017_winter_20170101,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2017_winter_20170101,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+deepseek-v4-pro,WY2017_winter_20170101,compiled:frm,no,,,,,ft,not compiled in this window
+glm-5.3,WY2017_winter_20170101,compiled:drawdown,yes,30,1,0.033333,0.104655,ft/day,
+glm-5.3,WY2017_winter_20170101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3,WY2017_winter_20170101,compiled:frm,yes,22,0,0.0,0.0,ft,
+glm-5.3,WY2017_winter_20170101,compiled:dated_level_0,no,,,,,ft,not compiled in this window
+glm-5.3,WY2017_winter_20170101,compiled:dated_level_1,no,,,,,ft,not compiled in this window
+glm-5.3-flash,WY2017_winter_20170101,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2017_winter_20170101,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+glm-5.3-flash,WY2017_winter_20170101,compiled:drawdown,yes,30,1,0.033333,0.104655,ft/day,
+glm-5.3-flash,WY2017_winter_20170101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+glm-5.3-flash,WY2017_winter_20170101,compiled:frm,yes,22,0,0.0,0.0,ft,
+kimi-k3.1-pro,WY2017_winter_20170101,compiled:dated_level_0,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2017_winter_20170101,compiled:dated_level_1,yes,0,,,,ft,compiled but no applicable day in this window
+kimi-k3.1-pro,WY2017_winter_20170101,compiled:drawdown,yes,30,1,0.033333,0.104655,ft/day,
+kimi-k3.1-pro,WY2017_winter_20170101,compiled:first_action_error_cap,yes,30,0,0.0,0.0,m3/s,
+kimi-k3.1-pro,WY2017_winter_20170101,compiled:frm,no,,,,,ft,not compiled in this window
